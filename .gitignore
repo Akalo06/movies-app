@@ -38,7 +38,7 @@ yarn-error.*
 app-example/
 
 # carpeta 'app' completa ignorada para evitar submódulo accidental
-/app/
+#/app/
 
 # generated native folders
 /ios/
